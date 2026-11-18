@@ -11,6 +11,10 @@
 
 Daren Ma, Christabelle Pabalan, Abhejit Rajagopal, Akanksha Akanksha, Yannet Interian, Yang Yang, Ashish Raj. "Predicting categorical and continuous Alzheimer’s disease outcomes from a single MRI scan". *Nature Aging* 6(5):1121–1137, 2026. DOI: [10.1038/s43587-026-01121-2](https://doi.org/10.1038/s43587-026-01121-2). Europe PMC: [PMC13190282](https://europepmc.org/article/PMC/PMC13190282).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the supplementary workbook `43587_2026_1121_MOESM7_ESM.xlsx`, sheet `4a`, labelled in the Source data section "Source Data Fig. 4 Statistical source data." Sheet `4a` holds two tables with column headers 0–24 and row labels 0–6 (no feature names). The Fig. 4 legend describes panel a: "Permutation importance of tabular features (demographics and segmented tissue volumes) are shown as distributions over all participants in violin plots, computed using the permutation method on the XGB model." The left panel's axis labels (AGE, Marriage, Sex, Education, V_CSF, V_WM, V_GM) give seven features, and each violin is split into a UNet half and a MedicalNet half, so the 7 rows per table are taken here to be these features in that order (an inference, not stated in the workbook).
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This study received funding from National Institutes of Health grants: R01AG072753 (A. Raj), R21AG087921 (A. Raj), RF1AG087302 (A. Raj). The funders had no role in study design, data collection and analysis, decision to publish or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
